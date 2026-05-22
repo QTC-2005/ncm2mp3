@@ -1,0 +1,43 @@
+## .NET build outputs
+**/bin/
+**/obj/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+## NuGet
+**/[Pp]ackages/*
+!**/[Pp]ackages/build/
+*.nupkg
+
+## Visual Studio
+.vs/
+*.sln.ide/
+
+## JetBrains Rider
+.idea/
+*.sln.iml
+
+## VS Code
+.vscode/
+
+## Windows
+Thumbs.db
+Desktop.ini
+*.dbg
+
+## ffmpeg archive
+ffmpeg-*.7z
+
+## Upstream ncmdump source (separate project)
+ncmdump-*/
+
+## Published builds
+Ncm2Mp3Desktop/dist/NCM2MP3/
+Ncm2Mp3Desktop/dist/Q-NCM2E/
+
+## Temp test data
+Ncm2Mp3Desktop/dist/ffmpeg-cover-test/
+Ncm2Mp3Desktop/dist/ffmpeg-smoke/
+Ncm2Mp3Desktop/dist/installers/

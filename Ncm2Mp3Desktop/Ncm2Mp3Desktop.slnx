@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="Ncm2Mp3.App/Ncm2Mp3.App.csproj" />
+  <Project Path="Ncm2Mp3.Core/Ncm2Mp3.Core.csproj" />
+  <Project Path="Ncm2Mp3.Tests/Ncm2Mp3.Tests.csproj" />
+</Solution>
